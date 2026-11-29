@@ -1,4 +1,4 @@
-# Field Stream Hypothesis former Universal Quantum Foam Hypothesis (UQSH)
+# Field Stream Hypothesis (FiSH) former Universal Quantum Foam Hypothesis (UQSH)
 
 A field-based hypothesis that mechanically explains all physical phenomena.
 
